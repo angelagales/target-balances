@@ -64,7 +64,7 @@ names(ea3) <- ea2   # so ea3["DE"] gives "DEU"
 #    TARGET series only start in May 2008, so first December is 2008.
 #    Flows from 2009, TARGET from Dec 2008 to Dec 2025.
 base_year   <- 2008
-target_year <- 2025 (can chaneg to 2026 when data is released)
+target_year <- 2025   # change to 2026 when data is released
 
 world_imf <- "G001"   # "World" for the IMF
 world_bis <- "5J"     # "All countries" for the BIS
