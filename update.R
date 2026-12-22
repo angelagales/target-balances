@@ -63,16 +63,7 @@ topic_what <- tags$details(
   p("TARGET balances are the net claims and liabilities of the euro area 
     national central banks (NCBs) vis-à-vis the ECB which arise through 
     cross-border payments settled in central bank money. These payments 
-  are made through TARGET, the Eurosystem's payment system (ECB-inspired 
-  definition.")
-)
-
-topic_read <- tags$details(
-  tags$summary("How to read the chart"),
-  p("Above zero: over time, more money has flowed into that country than
-     out of it. Below zero: the opposite."),
-  p("By design, all balances together add up to zero, once the ECB and the
-     non-euro central banks that take part are included.")
+  are made through TARGET, the Eurosystem's payment system.")
 )
 
 topic_include <- tags$details(
