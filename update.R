@@ -106,7 +106,7 @@ topic_source <- tags$details(
     tags$a(href = "https://data.ecb.europa.eu/data/datasets/TGB",
            "ECB Data Portal, dataset TGB"),
     ". End-of-month values.
-     Country data start in 2001; the ECB's own balance starts in 2008.")
+     All series start in May 2008.")
 )
 
 
@@ -213,7 +213,7 @@ page <- tagList(
     div(chart),                                  # left column
     div(                                         # right column
       p(class = "small", "Click a topic to read more:"),
-      topic_what, topic_read, topic_include,
+      topic_what, topic_include,
             topic_history, topic_source
     )
   ),
