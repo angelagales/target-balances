@@ -115,7 +115,7 @@ topic_source <- tags$details(
     tags$a(href = "https://data.ecb.europa.eu/data/datasets/TGB",
            "ECB Data Portal, dataset TGB"),
     ". End-of-month values.
-     Country data start in 2001; the ECB's own balance starts in 2008.")
+     All series start in May 2008.")
 )
 
 
